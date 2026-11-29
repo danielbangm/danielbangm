@@ -24,6 +24,20 @@ I enjoy taking an application from source code to a running cloud environment 鈥
 
 ### Featured Projects
 
+**[NEXORA: AWS EKS Microservices & GitOps](https://github.com/danielbangm/nexora-ecommerce)**
+
+An end-to-end cloud infrastructure and platform engineering project demonstrating the deployment of a five-component microservices application on AWS.
+
+- Provisioned modular AWS infrastructure using Terraform.
+
+- Containerized and deployed microservices on Amazon EKS.
+
+- Implemented Kubernetes service discovery, health checks and ALB-based routing.
+
+- Developed reusable Helm templates and configured Argo CD for GitOps continuous delivery.
+
+- Tech Stack: AWS 路 Terraform 路 Docker 路 Kubernetes 路 Helm 路 Argo CD 路 GitOps
+
 **[AWS EKS DevOps & GitOps Infrastructure](https://github.com/danielbangm/spark-eks-devops)**
 
 Built a dating-app (SPARK) containerized Flask-based application on Amazon EKS with Terraform-managed infrastructure, Kubernetes autoscaling, AWS Application Load Balancer, Jenkins CI/CD, and GitHub Actions鈥揂rgo CD GitOps automation.
